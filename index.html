@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SecureTalk (Web Demo)</title>
+  <style>
+    body { font-family: Arial; background:#f3f5fc; display:flex; justify-content:center; margin-top:50px;}
+    .box { background:white; padding:30px; border-radius:15px; width:500px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+    input { margin:5px; padding:5px; }
+    button { margin:5px; padding:5px 10px; }
+    textarea { width:100%; height:200px; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>SecureTalk (Web Demo)</h2>
+    <input id="usernameInput" placeholder="your username" />
+    <button id="registerBtn">Register (generate keys)</button>
+    <button id="loginBtn">Login</button>
+    <br />
+    <input id="targetInput" placeholder="target username" />
+    <button id="getPubKeyBtn">Get Target PubKey</button>
+    <button id="handshakeBtn">Start Handshake</button>
+    <br />
+    <textarea id="chatBox" readonly></textarea><br />
+    <input id="messageInput" placeholder="type a message" />
+    <button id="sendBtn">Send</button>
+    <p>Messages encrypted client-side with ECDH + AES-GCM.</p>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
